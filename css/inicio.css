@@ -1,0 +1,104 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    font-weight: normal;
+}
+.titulo{
+    color: red;
+    text-align: center;
+    text-decoration: line-through;
+    text-decoration: overline;
+    text-decoration: underline;
+    text-transform: capitalize;
+    text-shadow: 0px 0px 10px red;
+
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    font-weight: bolder;
+    font-style: italic;
+
+    margin: 10px;
+    margin: 20px 10px;
+    margin: 50px 40px 30px 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    margin-right: 40px;
+    margin-block: 50px;
+    margin-inline: 30px;
+    margin-block-start: 66px;
+    margin-block-end: 44px;
+    margin-inline-start: 33px;
+    margin-block-end: 22px;
+
+    padding: 25px;
+
+    border-color: blue;
+    border-width: 5px;
+    border-style: solid;
+    border: 10px solid red;
+    border-radius: 122px;
+    border-left-color: rgb(79, 165, 42);
+    border-left-width: 5px;
+    border-left-style: dotted;
+    border-left: 4px dotted blue;
+    border-top-left-radius: 45px;
+    border-bottom-right-radius: opx;
+
+
+}
+.circulo{
+    width: 190px;
+    height:190px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 50%;
+    background: rgb(216, 6, 6);
+    background-color: yellow;
+    background-image: url(recursos/smile.png);
+    /*background-size: 50px;*/
+    background-size: 100%;
+    
+    /*background-size: 50px 50px;*/
+    background-repeat: no-repeat;
+   margin: auto;
+   /* background-position:12px 50px;*/
+   opacity: 0.5;
+   box-shadow: 12x 23px 10px 30px rebeccapurple;
+    
+}
+.contenido{
+    border: 2px;
+    width: 50vm;
+    border-radius: 50%;
+   
+
+
+}
+.div1{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+     background-color: aqua;
+     position: fixed;
+
+}
+.div2, .div3{
+    width: 150px;
+    height: 150px;
+    background-color: blueviolet;
+    top: 15px;
+    left: 70px;
+
+}
+.div3{
+    background-color: chartreuse;
+    position: sticky;
+
+}
+.div4{
+    width: 50px;
+    height: 50px;
+    background-color: chocolate;
+    border-radius: 50%;
+}
