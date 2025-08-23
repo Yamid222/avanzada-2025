@@ -1,0 +1,23 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+#texto{
+    color: aqua;
+}
+p{
+    text-transform: uppercase;
+}
+nav .menu a{
+    border: 1px solid rgb(61, 43, 226);
+}
+.lista li.item span {
+    color: chocolate;
+}
+.grande {
+font-size: 40px;
+}
+
+nav a {
+    font-size: 30px;
+}
